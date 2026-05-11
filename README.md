@@ -7,7 +7,6 @@ This project is a React application built with Vite, TypeScript, Ant Design, and
 - **Users List**: A table listing users with a debounced search by name.
 - **Data Fetching**: Extracted into a service pattern (`src/services/userService.ts`).
 - **State Management**: TanStack Query is used for caching, loading states, and error states. 
-- **Pagination Preparation**: TanStack Query is ready for pagination (the `useUsers` hook receives `limit` and `skip`), though UI controls for pagination are intentionally left out as per instructions.
 - **User Detail View**: A separate route (`/users/:id`) with rich user information.
 - **User Edit Form**: Includes Form validation (simulated PUT request updating the TanStack Query cache locally).
 - **Styling**: Basic UI structures built using Ant Design components with custom styles in SCSS.
